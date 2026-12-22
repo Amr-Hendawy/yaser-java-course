@@ -3,8 +3,8 @@ public class RH {
         if(x == -1){
             return ;
         }
-        method(x - 1);
         System.out.print(x + " ");
+        method(x - 1);
     } 
     public static void main(String[] args) {
         method(5);

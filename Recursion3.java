@@ -1,15 +1,16 @@
-public class Recursion3 {
-    public static int methode(int x ,int y){
-        if(x>y){
-            return x =x * y-1;
-        }else{
+public class Recursion3{
+    static int method(int x){
+        if(x==0){
             return 0;
-        }
+        } 
+        // return x+method(x-1);
+        System.out.print(x+" ");
+        return method(x-1);
+        
+
     }
     public static void main(String[] args) {
-        int result = methode(10, 1);
-        System.out.println(result);
-        
+        int reslt = method(10);
+        System.out.println(reslt);
     }
-}
-// for(int i =10; i>=0; i--)
+} 

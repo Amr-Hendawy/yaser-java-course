@@ -11,7 +11,7 @@ class Car {
 
     }
 
-    void acceletate() {
+    void accelerate() {
         speed += 20;
         System.out.println("cruunt speed" + speed);
     }

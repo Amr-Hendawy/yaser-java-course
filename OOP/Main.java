@@ -44,8 +44,8 @@ public class Main {
         car.speed = 0;
         car.displayInfo();
         car.start();
-        car.acceletate();
-        car.acceletate();
+        car.accelerate();
+        car.accelerate();
         car.brake();
     }
 }
